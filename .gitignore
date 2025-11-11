@@ -1,0 +1,17 @@
+# Build artifacts
+**/bin/
+**/obj/
+
+# User-specific files
+*.user
+*.suo
+
+# IDE folders
+.vs/
+.idea/
+
+# Local tooling
+.dotnet/
+
+# Logs
+*.log
